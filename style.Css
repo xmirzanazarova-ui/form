@@ -1,0 +1,207 @@
+.body{
+    background-color: blueviolet;
+}
+
+.box{
+    border: 10px solid chocolate;
+    width: 300px;
+    height: 200px;
+    background-color: aliceblue;
+    border-top-left-radius:50px ;
+    border-top-right-radius:60px ;
+    border-bottom-left-radius:50px ;
+    border-bottom-right-radius:60px ;
+
+}
+
+.box2{
+    border: 3px dashed green;
+    width: 300px;
+    height: 200px;
+    background-color: aliceblue;
+    border-radius: 70%;
+    border-top-left-radius:10px ;
+    border-bottom-right-radius:10px ;
+}
+
+.box3{
+    border: 10px solid blue;
+    width:300px ;
+    height: 200px;
+    background-color: aliceblue;
+    border-top-left-radius:10px ;
+    border-top-right-radius:200px ;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius:200px ;
+}
+
+.box4{
+    border: 8px solid greenyellow;
+    width: 300px;
+    height: 200px;
+    background-color: aliceblue;
+    border-top-left-radius:200px ;
+    border-top-right-radius:200px ;
+}
+
+
+.box5{
+    border: 5px solid black;
+    width: 300px;
+    height: 200px;
+    background-color: deeppink;
+    border-top-left-radius:100%;
+    border-top-right-radius:100% ;
+    border-bottom-left-radius:100% ;
+    border-bottom-right-radius:100% ;
+}
+
+ .box6{
+    border: 15px  solid black;
+    width: 500px;
+    height: 100px;
+    background-color: palevioletred;
+    border-top-left-radius:70px ;
+    border-top-right-radius:70px ;
+    border-bottom-left-radius: 90px;
+    border-bottom-right-radius:90px ;
+ }
+
+
+ .box7{
+    border: 3px solid black;
+    width: 500px;
+    height: 100px;
+    background-color: aquamarine;
+    border-top-left-radius: 100px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 100px;
+ }
+
+ .box8{
+    border: 2px solid black;
+    width: 500px;
+    height: 150px;
+    background-color: burlywood;
+    border-top-left-radius:100px ;
+    border-top-right-radius:10px ;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius:80px ;
+ }
+
+
+ .box9{
+    border: 5px solid black;
+    width: 400px;
+    height: 100px;
+    background-color: darkturquoise;
+    border-top-left-radius:20px ;
+    border-top-right-radius: 100px;
+    border-bottom-left-radius:80px ;
+    border-bottom-right-radius: 80px;
+ }
+
+
+ .box10{
+    border: 6px solid black;
+    width: 300px;
+    height: 100px;
+    background-color: lemonchiffon;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius:30px ;
+ }
+
+
+ .box11{
+    border: 10px ridge black;
+    width: 400px;
+    height: 130px;
+    background-color: antiquewhite;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 80px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius:10px ;
+
+ }
+
+
+ .box12{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(95, 95, 172);
+    border-radius: 70%;
+ }
+
+ .box13{
+    width: 300px;
+    height: 250px;
+    background-color: rgb(6, 6, 43);
+    border-top-left-radius:70% ;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius:80px ;
+
+ }
+
+
+
+ .box14{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(153, 97, 97);
+    border-top-left-radius: 100%;
+    border-bottom-right-radius:100% ;
+ }
+
+
+ .box15{
+    width: 300px;
+    height: 250px;
+    background-color: darkkhaki;
+    border-top-right-radius: 100%;
+    border-bottom-right-radius: 100%;
+ }
+
+ .box16{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(125, 79, 18);
+    border-radius: none;
+ }
+
+
+ .box17{
+    width: 300px;
+    height: 200px;
+    background-color: crimson;
+    border-radius: 30px;
+ }
+
+
+ .box18{
+    width: 300px;
+    min-height: 200px;
+    background-color: aqua;
+    border-radius: 100%;
+ }
+
+
+ .box19{
+    width: 300px;
+    height: 200px;
+    background-color: darkolivegreen;
+    border-radius: 30px 60px;
+ }
+
+
+ .box20{
+    width: 300px;
+    height: 200px;
+    background-color: gold;
+    border-radius: 10px 60px 30px;
+ }
+
+
